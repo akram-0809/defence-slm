@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.gguf
+*.safetensors
+*.bin
+audit.py
+Report.aux
+Report.log
+Report.out
