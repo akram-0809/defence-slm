@@ -1,0 +1,34 @@
+# Core ML / Training Dependencies
+torch==2.11.0
+transformers==4.40.0
+peft==0.11.1
+trl==0.9.4
+bitsandbytes==0.43.1
+accelerate==0.30.1
+datasets==2.19.0
+safetensors==0.4.3
+
+# Data Processing
+PyMuPDF==1.23.26          # fitz - PDF text extraction
+datasketch==1.6.4         # MinHash LSH deduplication
+
+# Evaluation & Utilities
+psutil==5.9.8             # System monitoring (RAM usage in demo.py)
+tqdm==4.66.4              # Progress bars (used in training)
+
+# Development / Notebook
+jupyter==1.0.0
+ipykernel==6.29.5
+notebook==7.2.0
+
+# Optional: For GGUF conversion (run in Colab/linux, not Windows)
+# llama-cpp-python==0.2.90
+# gguf==0.10.0
+
+# Note: The following are installed in Colab training notebook (train_on_colab.ipynb)
+# but not needed for local inference with Ollama:
+# - torch, transformers, peft, trl, bitsandbytes, accelerate, datasets (training only)
+# - PyMuPDF, datasketch (data pipeline only)
+
+# Minimal runtime requirements (for src/demo.py and src/evaluate.py):
+# psutil, urllib (stdlib), json (stdlib), re (stdlib)
